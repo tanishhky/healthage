@@ -1,4 +1,21 @@
-# healthage
+<p align="center">
+  <img src=".github/readme/banner.svg" width="100%" alt="healthage. Your Coachable Health Age from your own Google Health or Fitbit data, and the twelve-week plans that would lower it. Runs on your computer and talks only to Google.">
+</p>
+
+<p align="center">
+  <a href="https://github.com/tanishhky/healthage/actions/workflows/test.yml"><img src="https://github.com/tanishhky/healthage/actions/workflows/test.yml/badge.svg" alt="tests"></a>
+  <img src="https://img.shields.io/static/v1?label=python&message=3.9%2B&color=2A2140&labelColor=0B0A11&style=flat-square" alt="Python 3.9+">
+  <img src="https://img.shields.io/static/v1?label=dependencies&message=0&color=2A2140&labelColor=0B0A11&style=flat-square" alt="No dependencies">
+  <img src="https://img.shields.io/static/v1?label=network&message=Google%20only&color=2A2140&labelColor=0B0A11&style=flat-square" alt="Network: Google only">
+  <img src="https://img.shields.io/static/v1?label=license&message=MIT&color=2A2140&labelColor=0B0A11&style=flat-square" alt="MIT">
+</p>
+
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#connect-google-health">Connect Google Health</a> ·
+  <a href="#how-health-age-is-computed">How it is computed</a> ·
+  <a href="#privacy-and-security">Privacy</a>
+</p>
 
 **Your Coachable Health Age from your own wearable data, and the twelve-week plans that would lower it.** Runs on your computer, talks only to Google, needs nothing but Python.
 
@@ -55,6 +72,9 @@ Notes:
 ![connect dialog](docs/connect.png)
 
 ## How Health Age is computed
+
+<p align="center"><img src=".github/readme/pipeline.svg" width="100%" alt="Flow: connect your own Google OAuth client, sync 120 days locally, compute Health Age, rank twelve-week plans, show the dashboard."></p>
+
 
 For each domain *i*, the paper maps your value to a log hazard ratio, scales it by an overlap weight *wᵢ*, and converts risk to years with a Gompertz rate of 10% per year of age:
 
